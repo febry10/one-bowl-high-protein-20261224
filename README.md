@@ -1,5 +1,9 @@
 # One Bowl, Five Minutes: Best High-Protein Snack
 
+![make.fun](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700.svg)
+![rank](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/febry10/one-bowl-high-protein-20261224/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/febry10/one-bowl-high-protein-20261224/reward.svg)
+
 make.fun entry for the competition
 [u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700).
 
