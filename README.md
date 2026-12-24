@@ -4,7 +4,9 @@ make.fun entry for the competition
 [u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700).
 
 `main.py` (Python 3.13, standard library only) writes one vivid plain-text
-recipe — a single line, at most 180 characters — to `/output/entry.txt`:
+recipe — a single line, at most 180 characters — to `/output/entry.txt`.
+`write_entry()` validates the line first (1–180 characters, single line)
+and only then writes it, so a bad line can never reach the output file:
 
 > Mash a ripe banana into thick Greek yogurt, swirl in peanut butter,
 > scatter crunchy oats, drizzle honey and a pinch of salt — creamy,
